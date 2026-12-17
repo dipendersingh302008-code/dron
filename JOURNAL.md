@@ -1,57 +1,80 @@
 
-# Pakshi
+# Pakshi — Mini Drone
 
-development process of the Pakshi Mini Drone PCB, including component selection, schematic design, PCB layout,
-and routing. Each phase records  challenges faced, and improvements made during the development process.
+This journal documents the development process of the Pakshi Mini Drone PCB, including component selection, schematic design, PCB layout, and routing.
 
 ---
 
-## Phase 1 - Component chose
+## Phase 1 - Component Selection
+
 **Time Spent:** 1 Hour
 
-### Work Do
-- selecting the required electronic components for the drone.
+### Work Done
+- Selected the required electronic components for the drone.
 - Checked component availability and compatibility.
 
-### result
-Completed the initial component selection and prepared the required components for schematic design.
+### Result
+Completed the initial component selection and prepared the components for schematic design.
 
 ---
 
 ## Phase 2 - Schematic Design
+
 **Time Spent:** 2 Hours
 
-### Work Do
-- Connect components in the schematic.
-- Circuit wiring.
-- Checked the schematic errors.
+### Work Done
+- Connected components in the schematic.
+- Completed circuit wiring.
+- Checked the schematic for errors.
 
-### result
-Completed the schematic wiring and solve errors.
+### Work Session Evidence
+
+![Pakshi Schematic Design](image/schematic.png)
+
+*Figure 1: Schematic design of the Pakshi Mini Drone PCB.*
+
+### Result
+Completed the schematic wiring and resolved the identified errors.
 
 ---
 
 ## Phase 3 - PCB Layout
+
 **Time Spent:** 2 Hours
 
-### Work Do
-- Transfer schematic components into the PCB layout.
-- place component on pcb
+### Work Done
+- Transferred schematic components into the PCB layout.
+- Placed components on the PCB.
+- Designed a custom drone-shaped PCB.
 
-### result
-Completed initial PCB layout with a custom drone-shape.
+### Work Session Evidence
+
+![Pakshi PCB Layout](image/pcb.png)
+
+*Figure 2: PCB component placement and custom board layout.*
+
+### Result
+Completed the initial PCB layout with a custom drone-shaped design.
 
 ---
 
 ## Phase 4 - PCB Routing
+
 **Time Spent:** 2 Hours
 
 ### Work Done
-- Rout the PCB tracks between the components.
-- Review the final PCB layout for improvements.
+- Routed PCB tracks between components.
+- Reviewed the final PCB layout.
+- Checked routing for errors and possible improvements.
 
-### Outcome
-Completed PCB routing without errors .
+### Work Session Evidence
+
+![Pakshi 3D PCB Model](image/3d.png)
+
+*Figure 3: 3D representation of the Pakshi Mini Drone PCB.*
+
+### Result
+Completed the PCB routing and reviewed the final board layout.
 
 ---
 
@@ -69,7 +92,8 @@ Completed PCB routing without errors .
 
 ## Conclusion
 
-The initial development of the Pakshi Mini Drone PCB was completed through four major phases. 
-The work included component selection, schematic wiring and verification, custom PCB layout design, and PCB routing.
+The initial development of the Pakshi Mini Drone PCB was completed through four major phases.
 
+The process included component selection, schematic design, PCB layout development, and PCB routing.
 
+The included images provide visual references for the schematic, PCB layout, and final 3D design.
