@@ -1,33 +1,55 @@
-
 # Pakshi — Mini Drone
 
-**Pakshi** (पक्षी, meaning "bird" in Hindi) is a compact, 4-layer flight controller PCB designed for a mini quadcopter. 
+**Pakshi** (पक्षी, meaning "bird" in Hindi) is a compact, 4-layer flight controller PCB designed for a mini quadcopter.
+
 The board is built around the **ESP32-S3** and brings the main flight-control electronics together on a single PCB.
 
 The design includes an IMU, compass, barometer, four motor-driving stages, LiPo power-handling circuitry, and a USB-C connection.
 
 ## Demo and Development
 
-- **Demo Video:** [Demo video](https://youtu.be/jbQo66OVOyo)
-- **lapse:** [lapse video](https://lapse.hackclub.com/timelapse/XGq26Qyi9MZT)
+- **Demo Video:** [Demo Video](https://youtu.be/jbQo66OVOyo)
+- **Lapse:** [Development Timelapse](https://lapse.hackclub.com/timelapse/XGq26Qyi9MZT)
 
 ## PCB Design
 
 ### 3D
+
 ![Pakshi Mini Drone PCB - 3D Representation](image/3d.png)
 
 ### PCB Layout
+
 ![Pakshi Mini Drone PCB Layout](image/pcb.png)
 
 ### Schematic
+
 ![Pakshi Mini Drone Circuit Schematic](image/schematic.png)
 
-## Feature
+## Features
 
 - ESP32-S3-based flight controller.
 - Four-layer PCB design.
 - On-board IMU, compass, and barometer.
 - Four motor-driving stages.
+
+## Bill of Materials (BOM)
+
+The Bill of Materials is available in the repository as a CSV file.
+
+**BOM File:** [View Bill of Materials](BOM.csv)
+
+The BOM contains the following fields:
+
+- Component number
+- Quantity
+- Component description
+- Reference designator
+- PCB footprint
+- Component value
+- Manufacturer part number
+- Manufacturer name
+- Supplier part number
+- Supplier name
 
 ## Repository Structure
 
@@ -62,12 +84,14 @@ Pakshi-Mini-Drone/
     └── schematic.png
 ```
 
-## How to Use This Project
+## Project Files
 
-1. Download `Gerber_PCB_2026-11-01/` folder.
-2. Upload the Gerber files in PCB manufacturer such as [JLCPCB](https://jlcpcb.com/) or [PCBWay](https://www.pcbway.com/).
-3. Check the board dimensions and Gerber preview before ordering.
-4. For PCB assembly, upload the BOM and order parts
+- [Bill of Materials](BOM.csv)
+- [PCB Design Files](PCB/)
+- [Gerber Files](Gerber_PCB_2026-11-01/)
+- [Schematic Files](Schematic/)
+- [3D Model Files](OBJ%20file/)
+- [Development Journal](JOURNAL.md)
 
 ## Development Journal
 
@@ -101,4 +125,3 @@ For detailed development activities, see [JOURNAL.md](JOURNAL.md).
 ## AI Disclosure
 
 I used AI as an assistance tool during parts of this project, particularly for component research, component selection, and resolving design-related questions.
-
