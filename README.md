@@ -36,7 +36,7 @@ The design includes an IMU, compass, barometer, four motor-driving stages, LiPo 
 
 The Bill of Materials is available in the repository as a CSV file.
 
-**BOM File:** [View Bill of Materials](BOM.csv)
+**BOM File:** [View Bill of Materials](bom.csv)
 
 The BOM contains the following fields:
 
